@@ -107,7 +107,7 @@ export default function Contact() {
           JJ<span className="text-[#c9f31d]">.</span>
         </span>
         <span className="font-['DM_Mono'] text-xs text-[#6b6b80] tracking-wider">
-          © {new Date().getFullYear()} Joel Joseph. Built with Next.js & Tailwind CSS.
+          © {new Date().getFullYear()} Joel Joseph
         </span>
       </div>
     </section>
